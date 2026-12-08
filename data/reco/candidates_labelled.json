@@ -1,0 +1,522 @@
+[
+ {
+  "id": "candidate-aestura-atobarrier365-cleansing-milk",
+  "name": "Atobarrier365 Cleansing Milk",
+  "brand": "Aestura",
+  "product_type": "Cream Cleanser",
+  "price": 29.83,
+  "in_stock": true,
+  "concern_tags": [
+   "dehydration",
+   "compromised_barrier",
+   "dryness",
+   "tightness"
+  ],
+  "supportive_concern_tags": [
+   "sensitivity",
+   "redness"
+  ],
+  "key_ingredients": [
+   "ceramide_np",
+   "ceramide",
+   "cholesterol",
+   "panthenol",
+   "sodium_hyaluronate",
+   "hyaluronic_acid"
+  ],
+  "skin_types_best": [
+   "Dry Skin",
+   "Dehydrated Skin",
+   "Sensitive Skin",
+   "Barrier-Impaired Skin"
+  ],
+  "skin_types_general": [
+   "Normal Skin",
+   "Combination Skin",
+   "Acne-Prone Skin"
+  ],
+  "skin_types_not_suitable": [
+   "Extremely Oily Skin Requiring Stronger Cleansing"
+  ],
+  "concerns_not_addressable": [
+   "Active Inflammatory Acne",
+   "Cystic/Severe Acne",
+   "Hyperpigmentation",
+   "Deep Wrinkles",
+   "Severe Pore Congestion"
+  ]
+ },
+ {
+  "id": "candidate-torriden-dive-in-cleansing-milk",
+  "name": "DIVE-IN Cleansing Milk",
+  "brand": "Torriden",
+  "product_type": "Cream Cleanser",
+  "price": 23.4,
+  "in_stock": true,
+  "concern_tags": [
+   "dehydration",
+   "dryness",
+   "tightness"
+  ],
+  "supportive_concern_tags": [
+   "compromised_barrier",
+   "sensitivity"
+  ],
+  "key_ingredients": [
+   "hyaluronic_acid",
+   "panthenol",
+   "allantoin",
+   "peptides"
+  ],
+  "skin_types_best": [
+   "Dry Skin",
+   "Dehydrated Skin",
+   "Sensitive Skin"
+  ],
+  "skin_types_general": [
+   "Normal Skin",
+   "Combination Skin"
+  ],
+  "skin_types_not_suitable": [
+   "Extremely Oily Skin Requiring Stronger Cleansing"
+  ],
+  "concerns_not_addressable": [
+   "Active Inflammatory Acne",
+   "Cystic/Severe Acne",
+   "Hyperpigmentation",
+   "Deep Wrinkles",
+   "Severe Pore Congestion"
+  ]
+ },
+ {
+  "id": "candidate-isntree-yam-root-vegan-milk-cleanser",
+  "name": "Yam Root Vegan Milk Cleanser",
+  "brand": "Isntree",
+  "product_type": "Cream Cleanser",
+  "price": 20.99,
+  "in_stock": true,
+  "concern_tags": [
+   "dryness",
+   "dehydration",
+   "tightness"
+  ],
+  "supportive_concern_tags": [
+   "sensitivity"
+  ],
+  "key_ingredients": [
+   "dioscorea_japonica_root_extract",
+   "avena_sativa_kernel_extract"
+  ],
+  "skin_types_best": [
+   "Dry Skin",
+   "Sensitive Skin"
+  ],
+  "skin_types_general": [
+   "Normal Skin",
+   "Dehydrated Skin",
+   "Combination Skin"
+  ],
+  "skin_types_not_suitable": [
+   "Extremely Oily Skin Requiring Stronger Cleansing"
+  ],
+  "concerns_not_addressable": [
+   "Active Inflammatory Acne",
+   "Cystic/Severe Acne",
+   "Hyperpigmentation",
+   "Deep Wrinkles",
+   "Severe Pore Congestion"
+  ]
+ },
+ {
+  "id": "candidate-jumiso-d-panthenol-barrier-soothing-cleansing-milk",
+  "name": "D-Panthenol Barrier Soothing Cleansing Milk",
+  "brand": "Jumiso",
+  "product_type": "Cream Cleanser",
+  "price": 23.3,
+  "in_stock": true,
+  "concern_tags": [
+   "compromised_barrier",
+   "dehydration",
+   "dryness"
+  ],
+  "supportive_concern_tags": [
+   "sensitivity",
+   "redness"
+  ],
+  "key_ingredients": [
+   "panthenol",
+   "ceramide_np",
+   "ceramide",
+   "guaiazulene",
+   "chamomile",
+   "enzyme_exfoliant"
+  ],
+  "skin_types_best": [
+   "Dry Skin",
+   "Sensitive Skin",
+   "Barrier-Impaired Skin"
+  ],
+  "skin_types_general": [
+   "Normal Skin",
+   "Combination Skin",
+   "Dehydrated Skin"
+  ],
+  "skin_types_not_suitable": [
+   "Papain-Intolerant Skin",
+   "Chamomile-Allergic Skin"
+  ],
+  "concerns_not_addressable": [
+   "Active Inflammatory Acne",
+   "Cystic/Severe Acne",
+   "Hyperpigmentation",
+   "Deep Wrinkles",
+   "Severe Pore Congestion"
+  ]
+ },
+ {
+  "id": "candidate-skin1004-madagascar-centella-hyalu-cica-gentle-cleansing-milk",
+  "name": "Madagascar Centella Hyalu-Cica Gentle Cleansing Milk",
+  "brand": "SKIN1004",
+  "product_type": "Cream Cleanser",
+  "price": 11.96,
+  "in_stock": true,
+  "concern_tags": [
+   "sensitivity",
+   "redness",
+   "dehydration"
+  ],
+  "supportive_concern_tags": [
+   "compromised_barrier",
+   "dryness",
+   "irritation"
+  ],
+  "key_ingredients": [
+   "centella_asiatica",
+   "panthenol",
+   "ectoin",
+   "allantoin"
+  ],
+  "skin_types_best": [
+   "Sensitive Skin",
+   "Dry Skin",
+   "Dehydrated Skin"
+  ],
+  "skin_types_general": [
+   "Normal Skin",
+   "Combination Skin",
+   "Oily Skin"
+  ],
+  "skin_types_not_suitable": [
+   "Rose-Allergic Skin"
+  ],
+  "concerns_not_addressable": [
+   "Active Inflammatory Acne",
+   "Cystic/Severe Acne",
+   "Hyperpigmentation",
+   "Deep Wrinkles",
+   "Severe Pore Congestion"
+  ]
+ },
+ {
+  "id": "candidate-aestura-atobarrier365-cream-cleanser",
+  "name": "Atobarrier365 Cream Cleanser",
+  "brand": "Aestura",
+  "product_type": "Foam Cleanser",
+  "price": 12.74,
+  "in_stock": true,
+  "concern_tags": [
+   "compromised_barrier",
+   "dehydration",
+   "sensitivity"
+  ],
+  "supportive_concern_tags": [
+   "dryness",
+   "redness"
+  ],
+  "key_ingredients": [
+   "ceramide_np",
+   "ceramide",
+   "cholesterol",
+   "panthenol",
+   "sodium_hyaluronate"
+  ],
+  "skin_types_best": [
+   "Sensitive Skin",
+   "Barrier-Impaired Skin",
+   "Dry Skin",
+   "Dehydrated Skin"
+  ],
+  "skin_types_general": [
+   "Normal Skin",
+   "Combination Skin",
+   "Oily Skin",
+   "Acne-Prone Skin"
+  ],
+  "skin_types_not_suitable": [
+   "Extremely Oily Skin Requiring Stronger Cleansing"
+  ],
+  "concerns_not_addressable": [
+   "Active Inflammatory Acne",
+   "Cystic/Severe Acne",
+   "Hyperpigmentation",
+   "Deep Wrinkles",
+   "Severe Pore Congestion"
+  ]
+ },
+ {
+  "id": "candidate-etude-soonjung-ph-6-5-whip-cleanser",
+  "name": "SoonJung pH 6.5 Whip Cleanser",
+  "brand": "Etude",
+  "product_type": "Foam Cleanser",
+  "price": 10.52,
+  "in_stock": true,
+  "concern_tags": [
+   "sensitivity",
+   "redness",
+   "compromised_barrier"
+  ],
+  "supportive_concern_tags": [
+   "dehydration",
+   "irritation"
+  ],
+  "key_ingredients": [
+   "panthenol",
+   "madecassoside",
+   "green_tea"
+  ],
+  "skin_types_best": [
+   "Sensitive Skin",
+   "Combination Skin",
+   "Oily Skin",
+   "Barrier-Impaired Skin"
+  ],
+  "skin_types_general": [
+   "Normal Skin",
+   "Dry Skin",
+   "Acne-Prone Skin"
+  ],
+  "skin_types_not_suitable": [
+   "Extremely Dry Skin"
+  ],
+  "concerns_not_addressable": [
+   "Active Inflammatory Acne",
+   "Cystic/Severe Acne",
+   "Hyperpigmentation",
+   "Deep Wrinkles",
+   "Severe Pore Congestion"
+  ]
+ },
+ {
+  "id": "candidate-pyunkang-yul-calming-low-ph-foaming-cleanser",
+  "name": "Calming Low pH Foaming Cleanser",
+  "brand": "Pyunkang Yul",
+  "product_type": "Foam Cleanser",
+  "price": 11.64,
+  "in_stock": true,
+  "concern_tags": [
+   "sensitivity",
+   "redness"
+  ],
+  "supportive_concern_tags": [
+   "dehydration",
+   "irritation"
+  ],
+  "key_ingredients": [
+   "centella_asiatica",
+   "madecassoside",
+   "hyaluronic_acid",
+   "tea_tree_leaf_extract"
+  ],
+  "skin_types_best": [
+   "Sensitive Skin",
+   "Combination Skin",
+   "Oily Skin"
+  ],
+  "skin_types_general": [
+   "Normal Skin",
+   "Acne-Prone Skin"
+  ],
+  "skin_types_not_suitable": [
+   "Extremely Dry Skin",
+   "Tea-Tree-Intolerant Skin"
+  ],
+  "concerns_not_addressable": [
+   "Active Inflammatory Acne",
+   "Cystic/Severe Acne",
+   "Hyperpigmentation",
+   "Deep Wrinkles",
+   "Severe Pore Congestion"
+  ]
+ },
+ {
+  "id": "candidate-isntree-green-tea-fresh-cleanser",
+  "name": "Green Tea Fresh Cleanser",
+  "brand": "Isntree",
+  "product_type": "Gel Cleanser",
+  "price": 9.48,
+  "in_stock": true,
+  "concern_tags": [
+   "excess_sebum",
+   "dehydration"
+  ],
+  "supportive_concern_tags": [
+   "sensitivity",
+   "congested_pores"
+  ],
+  "key_ingredients": [
+   "green_tea",
+   "hyaluronic_acid",
+   "sodium_hyaluronate"
+  ],
+  "skin_types_best": [
+   "Oily Skin",
+   "Combination Skin",
+   "Dehydrated Skin",
+   "Sensitive Skin"
+  ],
+  "skin_types_general": [
+   "Normal Skin",
+   "Acne-Prone Skin"
+  ],
+  "skin_types_not_suitable": [
+   "Extremely Dry Skin"
+  ],
+  "concerns_not_addressable": [
+   "Active Inflammatory Acne",
+   "Cystic/Severe Acne",
+   "Hyperpigmentation",
+   "Deep Wrinkles",
+   "Severe Pore Congestion"
+  ]
+ },
+ {
+  "id": "candidate-torriden-dive-in-low-molecular-hyaluronic-acid-cleansing-foam",
+  "name": "DIVE-IN Low Molecular Hyaluronic Acid Cleansing Foam",
+  "brand": "Torriden",
+  "product_type": "Foam Cleanser",
+  "price": 15.95,
+  "in_stock": true,
+  "concern_tags": [
+   "dehydration",
+   "compromised_barrier"
+  ],
+  "supportive_concern_tags": [
+   "sensitivity",
+   "tightness"
+  ],
+  "key_ingredients": [
+   "hyaluronic_acid",
+   "sodium_hyaluronate",
+   "panthenol",
+   "allantoin"
+  ],
+  "skin_types_best": [
+   "Dehydrated Skin",
+   "Sensitive Skin",
+   "Combination Skin",
+   "Oily Skin"
+  ],
+  "skin_types_general": [
+   "Normal Skin",
+   "Dry Skin",
+   "Acne-Prone Skin"
+  ],
+  "skin_types_not_suitable": [
+   "Extremely Dry Skin"
+  ],
+  "concerns_not_addressable": [
+   "Active Inflammatory Acne",
+   "Cystic/Severe Acne",
+   "Hyperpigmentation",
+   "Deep Wrinkles",
+   "Severe Pore Congestion"
+  ]
+ },
+ {
+  "id": "candidate-celimax-dual-barrier-mild-gel-cleanser",
+  "name": "Dual Barrier Mild Gel Cleanser",
+  "brand": "Celimax",
+  "product_type": "Gel Cleanser",
+  "price": 18.02,
+  "in_stock": true,
+  "concern_tags": [
+   "compromised_barrier",
+   "dehydration"
+  ],
+  "supportive_concern_tags": [
+   "dryness",
+   "sensitivity"
+  ],
+  "key_ingredients": [
+   "ceramide_np",
+   "ceramide",
+   "cholesterol",
+   "phytosphingosine",
+   "strong_vitamin_c"
+  ],
+  "skin_types_best": [
+   "Dehydrated Skin",
+   "Barrier-Impaired Skin",
+   "Combination Skin"
+  ],
+  "skin_types_general": [
+   "Oily Skin",
+   "Normal Skin",
+   "Dry Skin",
+   "Acne-Prone Skin"
+  ],
+  "skin_types_not_suitable": [
+   "Highly Reactive Skin"
+  ],
+  "concerns_not_addressable": [
+   "Active Inflammatory Acne",
+   "Cystic/Severe Acne",
+   "Hyperpigmentation",
+   "Deep Wrinkles",
+   "Severe Pore Congestion"
+  ]
+ },
+ {
+  "id": "candidate-round-lab-soybean-panthenol-cleanser",
+  "name": "Soybean Panthenol Cleanser",
+  "brand": "Round Lab",
+  "product_type": "Foam Cleanser",
+  "price": 15.47,
+  "in_stock": true,
+  "concern_tags": [
+   "dehydration",
+   "compromised_barrier",
+   "dryness"
+  ],
+  "supportive_concern_tags": [
+   "sensitivity",
+   "tightness"
+  ],
+  "key_ingredients": [
+   "panthenol",
+   "ceramide_np",
+   "ceramide",
+   "cholesterol",
+   "soybean_extract"
+  ],
+  "skin_types_best": [
+   "Dry Skin",
+   "Dehydrated Skin",
+   "Sensitive Skin"
+  ],
+  "skin_types_general": [
+   "Normal Skin",
+   "Combination Skin"
+  ],
+  "skin_types_not_suitable": [
+   "Extremely Oily Skin Requiring Stronger Cleansing"
+  ],
+  "concerns_not_addressable": [
+   "Active Inflammatory Acne",
+   "Cystic/Severe Acne",
+   "Hyperpigmentation",
+   "Deep Wrinkles",
+   "Severe Pore Congestion"
+  ]
+ }
+]

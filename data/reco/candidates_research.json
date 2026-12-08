@@ -1,0 +1,827 @@
+[
+  {
+    "brand": "AESTURA",
+    "name": "ATOBARRIER365 Cleansing Milk",
+    "form": "milk cleanser",
+    "size_ml": 200,
+    "gaps": [
+      "A"
+    ],
+    "inci": [
+      "Water / Aqua / Eau",
+      "Cetyl Ethylhexanoate",
+      "Butylene Glycol",
+      "Isododecane",
+      "C18-21 Alkane",
+      "Lauryl Glucoside",
+      "Polyglyceryl-6 Laurate",
+      "1,2-Hexanediol",
+      "Isotridecyl Isononanoate",
+      "Xanthan Gum",
+      "Myristyl Glucoside",
+      "Cetearyl Olivate",
+      "Betaine",
+      "Panthenol",
+      "Polyglyceryl-6 Dicaprate",
+      "Sorbitan Olivate",
+      "Cellulose",
+      "Ethylhexylglycerin",
+      "Citric Acid",
+      "Pentylene Glycol",
+      "Glyceryl Caprylate",
+      "Zinc Chloride",
+      "Mannitol",
+      "Cetyl-PG Hydroxyethyl Palmitamide",
+      "Stearic Acid",
+      "Ceramide NP",
+      "Tocopherol",
+      "Hydrogenated Lecithin",
+      "Silica",
+      "Cholesterol",
+      "Sphingolipids",
+      "Sodium Hyaluronate",
+      "Hydroxypropyl Methylcellulose",
+      "Tromethamine"
+    ],
+    "contains": {
+      "fragrance": false,
+      "essential_oils": [],
+      "exfoliating_acids": [],
+      "alcohol_denat": false,
+      "ascorbic_acid": false
+    },
+    "ph": null,
+    "claims": [
+      "Suitable for sensitive and reactive skin (brand)",
+      "Sensitive skin panel tested",
+      "Dermatologist tested: 48h patch test at university hospital dermatology dept",
+      "Non-comedogenic tested (31 adults with acne-prone/troubled sensitive skin, 4 weeks)",
+      "Ophthalmologically tested",
+      "Free of fragrances, sulfate surfactants, soap, PEG, parabens, silicone oil, synthetic colorants",
+      "Removes makeup and sunscreen (brand removal claims)"
+    ],
+    "price": {
+      "amount": 25.5,
+      "currency": "GBP",
+      "where": "Hello Seoul UK (sale; RRP GBP 32.99). Also USD 32.00 sale / 40.00 regular at Holiholic. No EUR price found."
+    },
+    "sources": [
+      "https://int.aestura.com/products/atobarrier-365-cleansing-milk",
+      "https://helloseoul.co.uk/products/aestura-atobarrier-365-cleansing-milk-200ml",
+      "https://holiholic.com/products/aestura-atobarrier-365-cleansing-milk-200ml"
+    ],
+    "confidence": "Ingredients, size and claims verified on Aestura official international site (int.aestura.com). Citric acid is a pH adjuster only. Ceramide NP, cholesterol, panthenol present; no centella. Price taken from search-result snippets of retailers (not fetched directly)."
+  },
+  {
+    "brand": "Torriden",
+    "name": "DIVE-IN Cleansing Milk",
+    "form": "milk cleanser",
+    "size_ml": 200,
+    "gaps": [
+      "A"
+    ],
+    "inci": [
+      "Water",
+      "Ethylhexyl Palmitate",
+      "Cetyl Ethylhexanoate",
+      "Glycerin",
+      "Polyglyceryl-4 Caprate",
+      "Polyglyceryl-6 Caprylate",
+      "Tripropylene Glycol",
+      "Cetearyl Olivate",
+      "Sorbitan Olivate",
+      "Hydroxyacetophenone",
+      "Cetearyl Alcohol",
+      "Ethylhexylglycerin",
+      "Ammonium Acryloyldimethyltaurate/VP Copolymer",
+      "Sodium Polyacryloyldimethyl Taurate",
+      "Stearyl Alcohol",
+      "Cetearyl Glucoside",
+      "Glucose",
+      "1,2-Hexanediol",
+      "Arachidyl Alcohol",
+      "Maltodextrin",
+      "Hydrolyzed Hyaluronic Acid",
+      "Cetyl Alcohol",
+      "Hydrolyzed Gardenia Florida Extract",
+      "Allantoin",
+      "Panthenol",
+      "Butylene Glycol",
+      "Malachite Extract",
+      "Caprylyl Glycol",
+      "Acetyl Hexapeptide-8",
+      "Copper Tripeptide-1",
+      "Palmitoyl Pentapeptide-4",
+      "Palmitoyl Tripeptide-1",
+      "Tripeptide-1",
+      "Hexapeptide-9",
+      "Hyaluronic Acid",
+      "Potassium Hyaluronate",
+      "Sodium Acetylated Hyaluronate",
+      "Dimethylsilanol Hyaluronate",
+      "Hydrolyzed Sodium Hyaluronate",
+      "Hydroxypropyltrimonium Hyaluronate",
+      "Nonapeptide-1",
+      "Sodium Hyaluronate"
+    ],
+    "contains": {
+      "fragrance": false,
+      "essential_oils": [],
+      "exfoliating_acids": [],
+      "alcohol_denat": false,
+      "ascorbic_acid": false
+    },
+    "ph": "mildly acidic (no number stated)",
+    "claims": [
+      "Suitable for sensitive skin, gentle on the skin barrier (YesStyle listing)",
+      "Dermatologically tested",
+      "Removes sunscreen and base makeup",
+      "Multiple hyaluronic acids, peptides, panthenol, allantoin",
+      "Fragrance and essential-oil free (INCIDecoder highlight)"
+    ],
+    "price": {
+      "amount": 20.0,
+      "currency": "GBP",
+      "where": "Pure Seoul UK regular price; Lyko PL listed EUR 30.50; YesStyle showed no price and 'not available to ship' at time of check"
+    },
+    "sources": [
+      "https://www.yesstyle.com/en/torriden-dive-in-cleansing-milk-200ml/info.html/pid.1137790560",
+      "https://inkeedecoder.com/products/torriden-dive-in-cleansing-milk",
+      "https://pureseoul.co.uk/products/torriden-dive-in-cleansing-milk",
+      "https://lyko.com/en/torriden/torriden-dive-in-cleansing-milk-200-ml"
+    ],
+    "confidence": "Ingredients verified on YesStyle listing (list above copied from YesStyle); INCIDecoder has the same ingredients in a different order (order differs between sources, so treat order as uncertain). Shop brand. No ceramides and no centella; barrier support is panthenol/allantoin/HA. Prices from search snippets."
+  },
+  {
+    "brand": "Isntree",
+    "name": "Yam Root Vegan Milk Cleanser",
+    "form": "milk cleanser",
+    "size_ml": 220,
+    "gaps": [
+      "A"
+    ],
+    "inci": [
+      "Water",
+      "Helianthus Annuus (Sunflower) Seed Oil",
+      "Ethylhexyl Palmitate",
+      "1,2-Hexanediol",
+      "Polyglyceryl-10 Myristate",
+      "Arachidyl Alcohol",
+      "Glycerin",
+      "Cetearyl Alcohol",
+      "Butylene Glycol",
+      "Behenyl Alcohol",
+      "Arachidyl Glucoside",
+      "Glucose",
+      "Coco-Glucoside",
+      "Glyceryl Stearate",
+      "Dioscorea Japonica Root Extract",
+      "Hibiscus Esculentus Fruit Extract",
+      "Nelumbo Nucifera Root Extract",
+      "Undaria Pinnatifida Extract",
+      "Laminaria Japonica Extract",
+      "Glycine Max (Soybean) Seed Extract",
+      "Cocos Nucifera (Coconut) Fruit Extract",
+      "Oryza Sativa (Rice) Extract",
+      "Prunus Amygdalus Dulcis (Sweet Almond) Seed Extract",
+      "Avena Sativa (Oat) Meal Extract",
+      "Citric Acid",
+      "Xanthan Gum",
+      "Sodium Polyacrylate"
+    ],
+    "contains": {
+      "fragrance": false,
+      "essential_oils": [],
+      "exfoliating_acids": [],
+      "alcohol_denat": false,
+      "ascorbic_acid": false
+    },
+    "ph": null,
+    "claims": [
+      "Creamy, non-foaming cleanser that turns milky with water (YesStyle)",
+      "Suitable for easily irritated skin; targets dryness, dehydration, compromised barrier (YesStyle)",
+      "Free of potentially irritating ingredients; eye-friendly (YesStyle)",
+      "100% vegan, cruelty-free",
+      "Fragrance and essential-oil free (INCIDecoder highlight)"
+    ],
+    "price": {
+      "amount": 20.99,
+      "currency": "EUR",
+      "where": "YesStyle single 220 ml (bundle 2x220 ml EUR 30.85); Lyko EUR 23.95"
+    },
+    "sources": [
+      "https://www.yesstyle.com/en/isntree-yam-root-vegan-milk-cleanser-2pcs-bundle-set-220ml-x-2-pcs/info.html/pid.1137960723",
+      "https://inkeedecoder.com/products/isntree-yam-root-vegan-milk-cleanser",
+      "https://lyko.com/en/assorted/k-beauty/k-beauty-hudvard/cleanser/isntree-yam-root-vegan-milk-cleanser-220-ml"
+    ],
+    "confidence": "Ingredients verified on YesStyle and INCIDecoder (same ingredients, order differs slightly; list above from YesStyle). Shop brand. Contains no ceramides, panthenol or centella (soothing via oat/yam). Note: sunflower oil and sweet almond/coconut extracts are high-ish on the list; coconut fruit extract is not coconut oil. INCIDecoder remarks no conventional preservative is listed."
+  },
+  {
+    "brand": "JUMISO",
+    "name": "D-Panthenol Barrier Soothing Cleansing Milk",
+    "form": "milk cleanser",
+    "size_ml": 300,
+    "gaps": [
+      "A"
+    ],
+    "inci": [
+      "Chamomilla Recutita (Matricaria) Flower Water",
+      "Water",
+      "Ethylhexyl Palmitate",
+      "Caprylic/Capric Triglyceride",
+      "Glycerin",
+      "Tripropylene Glycol",
+      "1,2-Hexanediol",
+      "Ammonium Acryloyldimethyltaurate/VP Copolymer",
+      "Cetearyl Alcohol",
+      "Glyceryl Stearate SE",
+      "Polyglyceryl-3 Methylglucose Distearate",
+      "Sorbitan Stearate",
+      "Cetearyl Olivate",
+      "Coco-Glucoside",
+      "Sorbitan Olivate",
+      "Arginine",
+      "Acrylates/C10-30 Alkyl Acrylate Crosspolymer",
+      "Ethylhexylglycerin",
+      "Linum Usitatissimum (Linseed) Seed Oil",
+      "Panthenol",
+      "Sucrose Cocoate",
+      "Papain",
+      "Sodium Gluconate",
+      "Citric Acid",
+      "Maltodextrin",
+      "Helianthus Annuus (Sunflower) Seed Oil",
+      "Simmondsia Chinensis (Jojoba) Seed Oil",
+      "Tocopherol",
+      "Adenosine",
+      "Sodium Guaiazulene Sulfonate",
+      "Ceramide NP",
+      "2,3-Butanediol",
+      "Hydrogenated Lecithin",
+      "Glyceryl Stearate",
+      "Cholesterol",
+      "Ceramide AS",
+      "Ceramide AP",
+      "Ceramide NS",
+      "Ceramide EOP"
+    ],
+    "contains": {
+      "fragrance": false,
+      "essential_oils": [],
+      "exfoliating_acids": [],
+      "alcohol_denat": false,
+      "ascorbic_acid": false
+    },
+    "ph": null,
+    "claims": [
+      "Dermatologist tested for hypersensitive and oily skin (YesStyle)",
+      "Free of artificial fragrance and colouring",
+      "Removes sunscreen and everyday makeup without stripping",
+      "Multi-ceramides, panthenol, azulene for redness",
+      "Cruelty-free"
+    ],
+    "price": {
+      "amount": 23.3,
+      "currency": "EUR",
+      "where": "YesStyle (awaiting stock, 7-14 days)"
+    },
+    "sources": [
+      "https://www.yesstyle.com/en/jumiso-d-panthenol-barrier-soothing-cleansing-milk-300ml/info.html/pid.1136235539",
+      "https://inkeedecoder.com/products/jumiso-d-panthenol-barrier-soothing-cleansing-milk"
+    ],
+    "confidence": "Ingredients verified on YesStyle and INCIDecoder (identical lists). Not a shop brand. Caveats: first ingredient is chamomile flower water (a hydrosol, may carry trace fragrant components) and it contains papain (a proteolytic enzyme exfoliant, not an acid) — flag for very reactive skin."
+  },
+  {
+    "brand": "SKIN1004",
+    "name": "Madagascar Centella Hyalu-Cica Gentle Cleansing Milk",
+    "form": "milk cleanser",
+    "size_ml": 200,
+    "gaps": [
+      "A"
+    ],
+    "inci": [
+      "Water",
+      "Ethylhexyl Stearate",
+      "Ethylhexyl Palmitate",
+      "Propanediol",
+      "Dicaprylyl Ether",
+      "Polyglyceryl-6 Stearate",
+      "Glycerin",
+      "Methylpropanediol",
+      "Pentylene Glycol",
+      "1,2-Hexanediol",
+      "Panthenol",
+      "Polyacrylate Crosspolymer-6",
+      "Acrylates/C10-30 Alkyl Acrylate Crosspolymer",
+      "Centella Asiatica Extract(2,000 ppm)",
+      "Polyglyceryl-6 Behenate",
+      "Musa Sapientum (Banana) Flower Extract",
+      "Rosa Damascena Flower Water",
+      "Butylene Glycol",
+      "Allantoin",
+      "Ectoin",
+      "Xanthan Gum",
+      "Pyrus Communis (Pear) Fruit Extract",
+      "Sodium Dilauramidoglutamide Lysine",
+      "Prunus Domestica Fruit Extract",
+      "Tocopherol",
+      "Ethylhexylglycerin",
+      "Cucumis Melo (Melon) Fruit Extract",
+      "Aminomethyl Propanediol",
+      "Citric Acid",
+      "Hedera Helix (Ivy) Leaf/Stem Extract",
+      "Sodium Phytate",
+      "Candida Bombicola/Glucose/Methyl Rapeseedate Ferment",
+      "Cynanchum Atratum Extract",
+      "Macadamia Ternifolia Seed Oil",
+      "Althaea Rosea Flower Extract",
+      "Hydrolyzed Vegetable Protein",
+      "Maltodextrin",
+      "Sodium Cocoyl Apple Amino Acids",
+      "Hydrolyzed Sodium Hyaluronate(0.002 ppm)",
+      "Moringa Oleifera Seed Oil",
+      "Beta-Glucan",
+      "Hexylene Glycol",
+      "Ceramide NP",
+      "Phytosphingosine",
+      "Hydrogenated Lecithin",
+      "Tetrasodium Glutamate Diacetate"
+    ],
+    "contains": {
+      "fragrance": false,
+      "essential_oils": [],
+      "exfoliating_acids": [],
+      "alcohol_denat": false,
+      "ascorbic_acid": false
+    },
+    "ph": "mildly acidic (no number stated)",
+    "claims": [
+      "Passed skin irritation test; suitable for all skin types incl. sensitive (YesStyle)",
+      "Mild acidic formula",
+      "Panthenol, beta-glucan, ceramide, centella",
+      "Fragrance and essential-oil free (INCIDecoder highlight)",
+      "YesStyle Powder Room Beauty Awards 2026 cleansing-milk pick"
+    ],
+    "price": {
+      "amount": 11.96,
+      "currency": "EUR",
+      "where": "YesStyle single 200 ml (2-pack EUR 21.53)"
+    },
+    "sources": [
+      "https://www.yesstyle.com/en/skin1004-madagascar-centella-hyalu-cica-gentle-cleansing-milk-2pcs/info.html/pid.1137514201",
+      "https://inkeedecoder.com/products/skin1004-madagascar-centella-hyalu-cica-gentle-cleansing-milk"
+    ],
+    "confidence": "Ingredients verified on YesStyle and INCIDecoder (identical). Not a shop brand. Caveat: contains Rosa Damascena Flower Water (rose hydrosol, may carry fragrant components) — borderline for the strict 'no essential oil' rule; YesStyle copy also says it 'removes dead skin cells' although no exfoliating acid is listed."
+  },
+  {
+    "brand": "AESTURA",
+    "name": "ATOBARRIER365 Cream Cleanser",
+    "form": "foam cleanser (creamy foam; despite the name it is not a cream/milk cleanser)",
+    "size_ml": null,
+    "gaps": [
+      "B"
+    ],
+    "inci": [
+      "Water (Aqua)",
+      "Glycerin",
+      "Potassium Cocoyl Glycinate",
+      "Sodium Lauroyl Glutamate",
+      "Glyceryl Stearate",
+      "Glycol Distearate",
+      "Sodium Cocoyl Glycinate",
+      "Lauryl Hydroxysultaine",
+      "Citric Acid",
+      "Coco-Glucoside",
+      "Decyl Glucoside",
+      "Betaine",
+      "Hydroxypropyl Starch Phosphate",
+      "Panthenol",
+      "Sodium Chloride",
+      "Caprylyl Glycol",
+      "Sodium Metaphosphate",
+      "Glyceryl Caprylate",
+      "Hydroxypropyl Guar Hydroxypropyltrimonium Chloride",
+      "Sphingomonas Ferment Extract",
+      "Ethylhexylglycerin",
+      "Zinc Chloride",
+      "Mannitol",
+      "Cetyl-PG Hydroxyethyl Palmitamide",
+      "Stearic Acid",
+      "Ceramide NP",
+      "Hydrogenated Lecithin",
+      "Tocopherol",
+      "Silica",
+      "Cholesterol",
+      "Sphingolipids",
+      "Sodium Hyaluronate",
+      "Hydroxypropyl Methylcellulose"
+    ],
+    "contains": {
+      "fragrance": false,
+      "essential_oils": [],
+      "exfoliating_acids": [],
+      "alcohol_denat": false,
+      "ascorbic_acid": false
+    },
+    "ph": "mildly acidic (no number stated)",
+    "claims": [
+      "Size 200 g (not ml)",
+      "Mildly acidic amino-acid surfactant formula",
+      "Skin type: dry and sensitive",
+      "Dermatologist tested: 48h patch test",
+      "Non-comedogenic tested (32 adults with acne-prone/troubled sensitive skin, 4 weeks)",
+      "Sensitive skin panel tested",
+      "Free of fragrances, sulfate surfactants, soap, PEG, parabens"
+    ],
+    "price": {
+      "amount": 14.0,
+      "currency": "USD",
+      "where": "Shilla Duty Free (200 g; ~USD 10.22 after discount) — no EU retailer price found"
+    },
+    "sources": [
+      "https://int.aestura.com/products/atobarrier365-cream-cleanser",
+      "https://inkeedecoder.com/products/aestura-atobarrier365-cream-cleanser",
+      "https://m.shilladfs.com/estore/kr/en/p/5869394"
+    ],
+    "confidence": "Ingredients and claims verified on Aestura official international site (matches INCIDecoder). Size is 200 g. Price weakly sourced (duty-free snippet). Marketed for dry/sensitive skin rather than oily; fits B as a very gentle low-pH amino-acid foam. Do NOT use for gap A: it lathers into a foam."
+  },
+  {
+    "brand": "ETUDE",
+    "name": "SoonJung pH 6.5 Whip Cleanser",
+    "form": "foam cleanser (whipped foam, pump)",
+    "size_ml": 150,
+    "gaps": [
+      "B"
+    ],
+    "inci": [
+      "Water",
+      "Glycerin",
+      "Sorbitol",
+      "Propanediol",
+      "Lauryl Glucoside",
+      "Disodium Cocoyl Glutamate",
+      "Panthenol",
+      "Madecassoside",
+      "Camellia Sinensis (Green Tea) Leaf Extract",
+      "Butylene Glycol",
+      "Citric Acid",
+      "Glyceryl Caprylate",
+      "Ethylhexylglycerin"
+    ],
+    "contains": {
+      "fragrance": false,
+      "essential_oils": [],
+      "exfoliating_acids": [],
+      "alcohol_denat": false,
+      "ascorbic_acid": false
+    },
+    "ph": "6.5 (in product name)",
+    "claims": [
+      "For sensitive / damaged skin",
+      "Fragrance-free, no artificial colourings or parabens",
+      "98% naturally derived ingredients",
+      "Panthenol and madecassoside"
+    ],
+    "price": {
+      "amount": 10.52,
+      "currency": "EUR",
+      "where": "YesStyle single 150 ml (also sold as 250 ml jumbo)"
+    },
+    "sources": [
+      "https://www.yesstyle.com/en/etude-soon-jung-ph-6-5-whip-cleanser-bundle-set-2-pcs/info.html/pid.1136265596",
+      "https://inkeedecoder.com/products/etude-soonjung-ph-6-5-whip-cleanser-2025"
+    ],
+    "confidence": "Ingredients verified on YesStyle (list above) and INCIDecoder 2025 entry; the INCIDecoder 2025 entry orders them slightly differently and adds Tocopherol, so a minor reformulation/version difference exists — check packaging. Very short, glucoside + glutamate surfactant formula. Note pH 6.5 is near-neutral, not 'low pH'."
+  },
+  {
+    "brand": "Pyunkang Yul",
+    "name": "Calming Low pH Foaming Cleanser",
+    "form": "foam cleanser (gel-to-foam)",
+    "size_ml": 150,
+    "gaps": [
+      "B"
+    ],
+    "inci": [
+      "Purified Water",
+      "Dipropylene Glycol",
+      "Disodium Laureth Sulfosuccinate",
+      "Disodium Cocoyl Glutamate",
+      "Coco-Glucoside",
+      "Polyglyceryl-10 Myristate",
+      "Camellia Japonica Flower Extract",
+      "Centella Asiatica Extract",
+      "Sodium Hyaluronate",
+      "Lonicera Japonica (Honeysuckle) Flower Extract",
+      "Melaleuca Alternifolia (Tea Tree) Leaf Extract",
+      "Salvia Officinalis Leaf Extract",
+      "Caprylic/Capric Triglyceride",
+      "Cetyl Ethylhexanoate",
+      "Ethylhexyl Palmitate",
+      "Hydrolyzed Hyaluronic Acid",
+      "Hydroxypropyltrimonium Hyaluronate",
+      "Sodium Hyaluronate Crosspolymer",
+      "Sodium Acetylated Hyaluronate",
+      "Madecassoside",
+      "Madecassic Acid",
+      "Asiaticoside",
+      "Asiatic Acid",
+      "Butylene Glycol",
+      "Citric Acid",
+      "Caprylyl Glycol",
+      "Hydroxyacetophenone",
+      "Morinda Citrifolia Seed Oil",
+      "Salix Alba Bark Extract",
+      "Polyquaternium-67",
+      "Propanediol",
+      "Ethylhexylglycerin",
+      "Disodium EDTA",
+      "1,2-Hexanediol"
+    ],
+    "contains": {
+      "fragrance": false,
+      "essential_oils": [],
+      "exfoliating_acids": [],
+      "alcohol_denat": false,
+      "ascorbic_acid": false
+    },
+    "ph": "low pH (no number stated)",
+    "claims": [
+      "Specially formulated for sensitive / hypersensitive skin",
+      "Fragrance and essential-oil free (INCIDecoder highlight)",
+      "Five kinds of cica",
+      "Brand copy also claims 'AHA for gentle exfoliation' (YesStyle editor's note)"
+    ],
+    "price": {
+      "amount": 12.79,
+      "currency": "USD",
+      "where": "YesStyle (snapshot from search; product page showed temporarily out of stock and no price at time of fetch)"
+    },
+    "sources": [
+      "https://www.yesstyle.com/en/pyunkang-yul-calming-low-ph-foaming-cleanser-150ml/info.html/pid.1100422203",
+      "https://inkeedecoder.com/products/pyunkang-yul-calming-low-ph-foaming-cleanser-2"
+    ],
+    "confidence": "Ingredients verified on YesStyle (list above) and INCIDecoder; YesStyle version includes Morinda Citrifolia Seed Oil (a fixed oil, not an essential oil) where INCIDecoder lists Pentylene Glycol. Caveats: tea tree LEAF EXTRACT (not oil) and willow bark extract (natural salicylates) present, and brand markets 'AHA' exfoliation (only citric acid is listed) — borderline for the 'no exfoliating acids' rule. Contains disodium laureth sulfosuccinate (mild, but not amino-acid/glucoside). Not a shop brand."
+  },
+  {
+    "brand": "Isntree",
+    "name": "Green Tea Fresh Cleanser",
+    "form": "gel cleanser",
+    "size_ml": 120,
+    "gaps": [
+      "B",
+      "C"
+    ],
+    "inci": [
+      "Water",
+      "Glycerin",
+      "Sodium Cocoyl Alaninate",
+      "Disodium Cocoamphodiacetate",
+      "Butylene Glycol",
+      "Sodium Methyl Cocoyl Taurate",
+      "1,2-Hexanediol",
+      "Lauryl Hydroxysultaine",
+      "Xanthan Gum",
+      "Sodium Chloride",
+      "Caprylyl Glycol",
+      "Acrylates/C10-30 Alkyl Acrylate Crosspolymer",
+      "Camellia Sinensis Leaf Powder",
+      "Camellia Sinensis Leaf",
+      "Camellia Sinensis Leaf Extract",
+      "Sodium Phytate",
+      "Malt Extract",
+      "Hexylene Glycol",
+      "Oenothera Biennis (Evening Primrose) Flower Extract",
+      "Pinus Palustris Leaf Extract",
+      "Pueraria Thunbergiana Root Extract",
+      "Ulmus Davidiana Root Extract",
+      "Ethylhexylglycerin",
+      "Hydrolyzed Glycosaminoglycans",
+      "Propanediol",
+      "Sodium Hyaluronate Crosspolymer",
+      "Sodium Hyaluronate",
+      "Benzyl Glycol",
+      "Hydrolyzed Hyaluronic Acid",
+      "Hyaluronic Acid"
+    ],
+    "contains": {
+      "fragrance": false,
+      "essential_oils": [],
+      "exfoliating_acids": [],
+      "alcohol_denat": false,
+      "ascorbic_acid": false
+    },
+    "ph": "~5.5 per one retailer (Mirai Skin snippet; not stated on YesStyle)",
+    "claims": [
+      "Low-irritant gel cleanser (YesStyle, 'New Version')",
+      "Four types of hyaluronic acid",
+      "Cleanses without tight, dry feeling",
+      "Helps remove excess sebum; suitable for oily skin",
+      "Fragrance and essential-oil free (INCIDecoder highlight)"
+    ],
+    "price": {
+      "amount": 9.48,
+      "currency": "EUR",
+      "where": "YesStyle 120 ml (sale; regular EUR 15.81)"
+    },
+    "sources": [
+      "https://www.yesstyle.com/en/isntree-green-tea-fresh-cleanser/info.html/pid.1114914570",
+      "https://inkeedecoder.com/products/isntree-green-tea-fresh-cleanser-2"
+    ],
+    "confidence": "Ingredients verified on YesStyle (New Version) and INCIDecoder (2026 upload) — identical. Shop brand. Amino-acid (alaninate, taurate) + amphoteric surfactants, HA-hydrating, no acids, no fragrance — best fit for C and good fit for B. pH number only from a retailer snippet (unverified)."
+  },
+  {
+    "brand": "Torriden",
+    "name": "DIVE-IN Low Molecular Hyaluronic Acid Cleansing Foam",
+    "form": "foam cleanser",
+    "size_ml": 150,
+    "gaps": [
+      "B",
+      "C"
+    ],
+    "inci": [
+      "Purified Water",
+      "Glycerin",
+      "Sodium Cocoyl Glycinate",
+      "Sodium Lauroyl Glutamate",
+      "Sodium Hyaluronate",
+      "Hyaluronic Acid",
+      "Hydrolyzed Hyaluronic Acid",
+      "Sodium Acetylated Hyaluronate",
+      "Hydroxypropyltrimonium Hyaluronate",
+      "Hydrolyzed Sodium Hyaluronate",
+      "Sodium Hyaluronate Crosspolymer",
+      "Potassium Hyaluronate",
+      "Panthenol",
+      "Allantoin",
+      "Trehalose",
+      "Tocopherol",
+      "Hamamelis Virginiana (Witch Hazel) Extract",
+      "Camellia Sinensis Leaf Extract",
+      "Chamomilla Recutita (Matricaria) Extract",
+      "Butylene Glycol",
+      "Dipropylene Glycol",
+      "Hydroxypropyl Starch Phosphate",
+      "Glyceryl Stearate SE",
+      "Potassium Benzoate",
+      "Sodium Chloride",
+      "Polyquaternium-67",
+      "Sodium Acetate",
+      "1,2-Hexanediol",
+      "Citric Acid",
+      "Ethylhexylglycerin",
+      "Disodium EDTA",
+      "Malachite Extract"
+    ],
+    "contains": {
+      "fragrance": false,
+      "essential_oils": [],
+      "exfoliating_acids": [],
+      "alcohol_denat": false,
+      "ascorbic_acid": false
+    },
+    "ph": "pH-balanced (no number stated)",
+    "claims": [
+      "Suitable for sensitive skin (YesStyle)",
+      "pH-balanced, vegan",
+      "Eight kinds of hyaluronic acid; protects moisture barrier",
+      "Fragrance and essential-oil free (INCIDecoder highlight)"
+    ],
+    "price": {
+      "amount": 15.95,
+      "currency": "EUR",
+      "where": "Peaches&Creme (MT) regular; EU range seen EUR 11.95-19.90 (The Baerry, Promofarma, Niche Beauty, Ma Petite Coree)"
+    },
+    "sources": [
+      "https://www.yesstyle.com/en/torriden-dive-in-low-molecular-hyaluronic-acid-cleansing-foam-150ml/info.html/pid.1115692619",
+      "https://inkeedecoder.com/products/torriden-dive-in-cleansing-foam",
+      "https://peachesandcremeshop.com/products/dive-in-cleansing-foam"
+    ],
+    "confidence": "Ingredients verified on YesStyle and INCIDecoder (same list; YesStyle runs two pairs together — split here as INCIDecoder lists them). Shop brand. It is a FOAM, so for C it is a fallback only (C asks for gel). Pure amino-acid surfactants (glycinate + glutamate). Contains witch hazel extract (type not specified). EUR prices from search snippets."
+  },
+  {
+    "brand": "celimax",
+    "name": "Dual Barrier Mild Gel Cleanser",
+    "form": "gel cleanser",
+    "size_ml": 200,
+    "gaps": [
+      "C"
+    ],
+    "inci": [
+      "Water",
+      "Coco-Betaine",
+      "Disodium Cocoamphodiacetate",
+      "Glycerin",
+      "Sodium Chloride",
+      "Potassium Cocoyl Glycinate",
+      "Acrylates Copolymer",
+      "1,2-Hexanediol",
+      "Polyglyceryl-10 Laurate",
+      "Ceramide AS",
+      "Ceramide AP",
+      "Ceramide EOP",
+      "Ceramide NP",
+      "Ceramide NS",
+      "Ascorbic Acid",
+      "Phytosphingosine",
+      "Myrothamnus Flabellifolia Leaf/Stem Extract",
+      "Hydrogenated Lecithin",
+      "Cetearyl Alcohol",
+      "Stearic Acid",
+      "Propanediol",
+      "Xanthan Gum",
+      "Ethylhexylglycerin",
+      "Disodium EDTA",
+      "Hexylene Glycol",
+      "Cholesterol",
+      "Citric Acid",
+      "Betaine",
+      "Sodium Citrate"
+    ],
+    "contains": {
+      "fragrance": false,
+      "essential_oils": [],
+      "exfoliating_acids": [],
+      "alcohol_denat": false,
+      "ascorbic_acid": true
+    },
+    "ph": "'low pH acidic formula' per INCIDecoder description (no number)",
+    "claims": [
+      "Formulated for dry, sensitive skin to support skin barrier (YesStyle)",
+      "Removes dirt and makeup without stripping natural lipids",
+      "Five ceramides",
+      "Skin irritation test completed",
+      "Vegan"
+    ],
+    "price": {
+      "amount": 19.8,
+      "currency": "USD",
+      "where": "YesStyle (listed price; temporarily out of stock at time of check)"
+    },
+    "sources": [
+      "https://www.yesstyle.com/en/celimax-dual-barrier-mild-gel-cleanser-200ml/info.html/pid.1100757186",
+      "https://inkeedecoder.com/products/celimax-dual-barrier-mild-gel-cleanser",
+      "https://inkeedecoder.com/products/celimax-dual-barrier-mild-gel-cleanser-2"
+    ],
+    "confidence": "Ingredients verified on YesStyle (list above; matches INCIDecoder 2021 entry). WARNING: a second INCIDecoder entry (2023) shows a different formula containing Disodium Laureth Sulfosuccinate and Cocamide Methyl MEA — two versions exist, check packaging. Contains Ascorbic Acid (low in list, part of ceramide complex) — fails the strict 'no ascorbic acid' rule of gap A and is borderline for B; acceptable for C only if trace vitamin C is tolerated. Shop brand. Out of stock on YesStyle."
+  },
+  {
+    "brand": "ROUND LAB",
+    "name": "Soybean Panthenol Cleanser",
+    "form": "foam cleanser (creamy low-pH foam)",
+    "size_ml": 150,
+    "gaps": [
+      "B"
+    ],
+    "inci": [
+      "Water (Aqua)",
+      "Sodium Cocoyl Isethionate",
+      "Glycerin",
+      "Lauryl Betaine",
+      "Glyceryl Stearate",
+      "Stearyl Alcohol",
+      "Sodium Methyl Cocoyl Taurate",
+      "Sodium Polyacrylate",
+      "Citric Acid",
+      "Glycine Max (Soybean) Seed Extract",
+      "Butylene Glycol",
+      "Sodium Phytate",
+      "1,2-Hexanediol",
+      "Dipropylene Glycol",
+      "Panthenol",
+      "Hydrogenated Lecithin",
+      "Cetearyl Olivate",
+      "Sorbitan Olivate",
+      "Ethylhexylglycerin",
+      "Caprylic/Capric Triglyceride",
+      "Polyglyceryl-10 Stearate",
+      "Ceramide NP",
+      "Cholesterol",
+      "Stearic Acid"
+    ],
+    "contains": {
+      "fragrance": false,
+      "essential_oils": [],
+      "exfoliating_acids": [],
+      "alcohol_denat": false,
+      "ascorbic_acid": false
+    },
+    "ph": "5.5 (retailer listings; INCIDecoder says 'low pH')",
+    "claims": [
+      "Low pH, soft foam",
+      "Dermatologically tested",
+      "Suitable for sensitive skin",
+      "Fragrance and essential-oil free (INCIDecoder highlight)"
+    ],
+    "price": {
+      "amount": 17.0,
+      "currency": "USD",
+      "where": "Olive Kollection / Style Korean (snippets); Sukoshi UK GBP 11.00 (GBP 9.00 promo)"
+    },
+    "sources": [
+      "https://inkeedecoder.com/products/round-lab-soybean-panthenol-cleanser",
+      "https://olivekollection.com/products/round-lab-soybean-panthenol-cleanser",
+      "https://sukoshi.com/en-gb/products/round-lab-soybean-panthenol-cleanser"
+    ],
+    "confidence": "Ingredients verified on INCIDecoder only (2025 upload); not cross-checked on an official/YesStyle page. Shop brand. Isethionate-based creamy foam positioned more for dry/sensitive skin; listed as a B fallback (gentle low-pH foam). Do not confuse with the older 'Soybean Nourishing Cleanser' (different product)."
+  }
+]
